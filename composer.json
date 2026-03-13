@@ -1,0 +1,21 @@
+{
+    "name": "user/projeto-alfa",
+    "autoload": {
+        "psr-4": {
+            "Morainstein\\Mvc\\": "turma25MVC/src/"
+        },
+        "files": [
+            "./turma25MVC/functions.php",
+            "./turma25MVC/routes.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "S0upM4n",
+            "email": "Fernandosiecm@gmail.com"
+        }
+    ],
+    "require": {
+        "ramsey/uuid": "^4.9"
+    }
+}
